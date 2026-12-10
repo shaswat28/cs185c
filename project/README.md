@@ -1,6 +1,6 @@
-California Upwelling
+# California upwelling
 
-This modeling project is an example to demonstrate the approximate scope, files, and organization of a class project for CS 185C.
+Final project for CS 185C: a regional MITgcm model of the Southern California Current, run with and without wind.
 
 Project Description
 
